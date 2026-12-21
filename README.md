@@ -33,6 +33,13 @@
 - **[HemoCare-Ai-main](https://github.com/Anirudh-0617/HemoCare-Ai-main)** — Gemini API-backed healthcare app, TypeScript and Vite.
 - **[PLANFINDER](https://github.com/Anirudh-0617/PLANFINDER)** — one place to compare OTT subscription plans instead of checking each service.
 
+## 🆕 Recent Work
+
+- **[nightshift-crew](https://github.com/Anirudh-0617/nightshift-crew)** — AI agents that clear SonarQube issues overnight, verified by the quality gate.
+- **[signsteps](https://github.com/Anirudh-0617/signsteps)** — sign-first word practice for Deaf and hard-of-hearing children.
+- **[resume-extraction-api](https://github.com/Anirudh-0617/resume-extraction-api)** — Python API for extracting structured data from resumes.
+- **[tndrr-ai-ml-assignment](https://github.com/Anirudh-0617/tndrr-ai-ml-assignment)** — LoRA fine-tuning, RAG from scratch, local inference and quantisation.
+
 ## 📊 GitHub Stats
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Anirudh-0617&theme=dark&hide_border=true)
